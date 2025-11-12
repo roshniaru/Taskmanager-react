@@ -1,0 +1,67 @@
+.history-container {
+  text-align: center;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.history-container h2 {
+  color: #75c1e7;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 600px;
+}
+
+.history-item {
+  background-color: #eaf7ff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.history-item:hover {
+  background-color: #d8f0ff;
+}
+
+.history-item .task-name {
+  font-weight: bold;
+  color: #333;
+}
+
+.history-item .action {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.history-item.created .action {
+  color: #007bff;
+}
+
+.history-item.completed .action {
+  color: #28a745;
+}
+
+.history-item.deleted .action {
+  color: #dc3545;
+}
+
+.history-item .time {
+  font-size: 0.9rem;
+  color: gray;
+}
+
+.no-history {
+  font-size: 1.2rem;
+  color: gray;
+}
